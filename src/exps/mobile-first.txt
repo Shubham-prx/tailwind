@@ -1,0 +1,13 @@
+<div className="bg-red-500 md:bg-blue-500">   
+      Hi there!
+</div>
+
+
+
+
+
+// by default tailwindcss or bootstrap are mobile first
+// that means every unprefixed class will be applicable to mobiles
+// and prefixed class will be applicable as you go wider with the widths
+
+// bg-red-500 up till its counterpart which is prefixed md:bg-blue-500 i.e., 768 and beyond
